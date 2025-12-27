@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\aplikasi-elektron\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27219BFD-B1FE-40A7-901D-992988177818}|aplikasi-elektron\\aplikasi-elektron.vbproj|c:\\users\\user\\source\\repos\\aplikasi-elektron\\aplikasi-elektron\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{27219BFD-B1FE-40A7-901D-992988177818}|aplikasi-elektron\\aplikasi-elektron.vbproj|solutionrelative:aplikasi-elektron\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\aplikasi-elektron\\aplikasi-elektron\\Form1.vb",
+              "RelativeDocumentMoniker": "aplikasi-elektron\\Form1.vb",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\aplikasi-elektron\\aplikasi-elektron\\Form1.vb [Design]",
+              "RelativeToolTip": "aplikasi-elektron\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-26T06:35:49.491Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

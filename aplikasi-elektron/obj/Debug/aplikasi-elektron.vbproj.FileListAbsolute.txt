@@ -1,0 +1,5 @@
+C:\Users\User\source\repos\aplikasi-elektron\aplikasi-elektron\obj\Debug\aplikasi-elektron.vbproj.AssemblyReference.cache
+C:\Users\User\source\repos\aplikasi-elektron\aplikasi-elektron\obj\Debug\aplikasi_elektron.Form1.resources
+C:\Users\User\source\repos\aplikasi-elektron\aplikasi-elektron\obj\Debug\aplikasi_elektron.Resources.resources
+C:\Users\User\source\repos\aplikasi-elektron\aplikasi-elektron\obj\Debug\aplikasi-elektron.vbproj.GenerateResource.cache
+C:\Users\User\source\repos\aplikasi-elektron\aplikasi-elektron\obj\Debug\aplikasi-elektron.vbproj.CoreCompileInputs.cache
